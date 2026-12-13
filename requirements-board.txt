@@ -1,0 +1,10 @@
+# PineaCAM (MaixCAM2 aarch64, Python 3.13) board dependencies
+# Note: fastapi, uvicorn, httpx, websockets, numpy, and maix are preinstalled on stock MaixCAM2 firmware.
+# sherpa-onnx-core MUST be installed alongside sherpa-onnx to avoid libonnxruntime.so version conflicts.
+sherpa-onnx==2.0.4
+sherpa-onnx-core==2.0.4
+fastapi>=0.115.0
+uvicorn>=0.30.0
+httpx>=0.27.0
+websockets>=13.0
+numpy>=1.26.0

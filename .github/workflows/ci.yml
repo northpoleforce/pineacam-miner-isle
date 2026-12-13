@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install gateway & test dependencies
+        run: pip install -r requirements-gateway.txt numpy
+
+      - name: Python syntax check
+        run: python -m py_compile pineashow/*.py server/*.py scripts/*.py tests/*.py
+
+      - name: Shell script syntax check
+        run: bash -n scripts/*.sh
+
+      - name: Frontend Web SDK syntax check
+        run: node --check web-sdk/pineacam.js
+
+      - name: Run unit & gateway relay tests
+        run: python -m unittest discover -s tests -v

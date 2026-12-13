@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local config (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+binding.json
+o5_config.json
+
+# Models & generated/custom media assets
+models/
+audio/generated/
+audio/custom/
+*.onnx
+*.axmodel
+*.tar.bz2
+*.wav
+*.mp3
+*.ogg
+
+# Runtime logs & OS artifacts
+*.log
+*.pid
+.DS_Store
+Thumbs.db

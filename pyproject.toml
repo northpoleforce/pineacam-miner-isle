@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pineashow"
+version = "1.0.0"
+description = "PineaCAM (MaixCAM2 1GiB) multimodal expressive AI hardware companion for Miner Isle"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "northpoleforce"}]
+keywords = ["pineacam", "maixcam2", "openbmb", "minicpm", "voxcpm2", "sherpa-onnx", "edge-ai", "bittensor"]
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "httpx>=0.27.0",
+    "websockets>=13.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+board = [
+    "sherpa-onnx==2.0.4",
+    "sherpa-onnx-core==2.0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/northpoleforce/pineacam-miner-isle"
+"Main Game" = "https://github.com/northpoleforce/miner-isle"
+"Live Demo" = "https://northpoleforce.top/miner-isle/"
+
+[tool.setuptools.packages.find]
+include = ["pineashow*"]
