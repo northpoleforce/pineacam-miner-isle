@@ -1,12 +1,12 @@
-# 松果CAM（PineaCAM）硬件工程与端云协同全栈手册（Notion 专属版）
+# 松果CAM（PineaCAM）硬件工程与端云协同全栈手册
 
 > [!NOTE]
-> **Notion 页面属性（Page Properties）**
+> **项目概览**
 > - **文档定位**：硬件专项工程手册（架构设计 · 真机规格核验 · 端云实测基准 · 排坑实录 · 路演运维 SOP）
 > - **硬件平台**：松果CAM（PineaCAM / Sipeed MaixCAM2 · **AXERA AX630C · 1 GiB RAM**）
 > - **系统与套件**：Ubuntu 22.04 LTS (`aarch64` / Kernel 4.19.125 / Python 3.13 / MaixPy 4.12.6) + `modelbest-suite 1.1.7`
-> - **独立硬件仓库**：`https://github.com/northpoleforce/pineacam-miner-isle`
-> - **联动主项目**：[《矿工岛 · Miner Isle》](https://github.com/northpoleforce/miner-isle) · 在线试玩：`https://northpoleforce.top/miner-isle/`
+> - **独立硬件仓库**：[northpoleforce/pineacam-miner-isle](https://github.com/northpoleforce/pineacam-miner-isle)
+> - **联动主项目**：[《矿工岛 · Miner Isle》](https://github.com/northpoleforce/miner-isle) · [在线试玩](https://northpoleforce.top/miner-isle/)
 > - **验收状态**：✅ **全链路真机实测通过**（声光剧场 / VNPU 5 FPS 情绪守护 / 纯板端离线 KWS+流式 ASR / `MiniCPM5-15B-A2.5B` + `VoxCPM2` / 手机端云网关与 5G WSS 跨网遥控）
 
 ---
@@ -214,7 +214,7 @@ pineacam-miner-isle/
 ├── scripts/                    # 一键部署、一键路演隧道、音色包可复现合成脚本、USB 无网代理、恢复原厂桌面
 ├── audio/                      # 音频资产目录规范与自定义原声/克隆指南（不含版权二进制）
 ├── tests/                      # 离线单元测试与网关双向 WSS 中继自动化验证
-├── docs/                       # Notion 硬件专属手册 + 架构/协议/排坑/部署专题文档
+├── docs/                       # 硬件全栈工程手册 + 架构/协议/排坑/部署专题文档
 └── .github/workflows/ci.yml    # GitHub Actions 自动语法校验与测试流水线
 ```
 

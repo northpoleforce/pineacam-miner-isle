@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **让 1 GiB 内存的松果CAM（AX630C）变身能看懂表情、听懂语音唤醒、实时流式听题、自带声光梗剧场与体感交互的多模态具身桌宠。**  
-> 专为 [《矿工岛 · Miner Isle》](https://github.com/northpoleforce/miner-isle)（在线试玩：https://northpoleforce.top/miner-isle/）打造，同时提供零侵入前端 SDK 与 5G 手机跨网遥控网关，可轻松复用到任意 Web 互动应用或教育硬件项目。
+> 专为 [《矿工岛 · Miner Isle》](https://github.com/northpoleforce/miner-isle)（[在线试玩](https://northpoleforce.top/miner-isle/)）打造，同时提供零侵入前端 SDK 与 5G 手机跨网遥控网关，可轻松复用到任意 Web 互动应用或教育硬件项目。
 
 ---
 
@@ -114,11 +114,12 @@ pineacam-miner-isle/
 ```
 
 ### 📚 深度文档索引
-- 📘 **[Notion 专属硬件全栈手册（可直接导入 Notion）](docs/NOTION_HARDWARE_HANDBOOK.md)** — 一文贯通硬件核验、架构、Benchmark、排坑与路演 SOP
+- 📘 **[松果CAM 硬件全栈工程手册](docs/HARDWARE_HANDBOOK.md)** — 一文贯通硬件核验、架构、Benchmark、排坑与路演 SOP
 - 🏛️ **[系统架构与 1 GiB 内存/线程模型](docs/ARCHITECTURE.md)** — 异构分工、音频优先级仲裁、双信号情绪融合公式
 - 🔌 **[WebSocket & HTTP 通信协议规范](docs/API_PROTOCOL.md)** — 完整 JSON 消息 Schema，便于接入任何第三方前端或游戏
 - 🧯 **[松果CAM 真机 6 大硬核排坑实录](docs/HARDWARE_PITFALLS.md)** — 含 Axera `arecord -c 1` 奇偶零填充 Bug、ONNX 版本隔离、`VoxCPM2` 流式 WAV 头修复等一手实证
 - 🛠️ **[部署、绑定与三场景路演运维指南](docs/DEPLOYMENT.md)** — USB/Wi-Fi 免密、无网 USB 代理、Nginx HTTPS/WSS 生产部署、5G 跨网遥控与故障排查
+- 🔊 **[音频资产规范与自定义/克隆指南](audio/README.md)** — 板端 48kHz WAV 与手机端 32kbps MP3 合成及替换说明
 
 ---
 

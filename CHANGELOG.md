@@ -16,4 +16,4 @@ All notable changes to **PineaShow (`pineacam-miner-isle`)** are documented in t
 - **Frontend Mobile-First SDK (`web-sdk/`)**:
   - Zero-dependency `pineacam.js` & `pineacam.css` with iOS/WeChat gesture-unlocked `AudioContext`, idempotent `decodeAudioData` playback, 320px/390px responsive bottom sheet, and quick-connect tunnel modal.
 - **Documentation & Tooling**:
-  - Dedicated Notion hardware engineering handbook, architecture guide, API protocol spec, 6-pitfall hardware postmortem, deployment SOP, reproducible voice-pack synthesis script, and GitHub Actions CI.
+  - Comprehensive hardware engineering handbook, architecture guide, API protocol spec, 6-pitfall hardware postmortem, deployment SOP, reproducible voice-pack synthesis script, and GitHub Actions CI.
